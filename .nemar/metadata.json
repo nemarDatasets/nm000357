@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Movie watching and recognition memory: depth-electrode macro iEEG from Keles et al. 2024 (DANDI 000623)",
-  "description": "Intracranial EEG recorded from clinical macroelectrode contacts of hybrid Behnke-Fried depth electrodes in 16 patients with drug-resistant epilepsy undergoing invasive monitoring. Participants passively watched an 8-minute edited excerpt of Hitchcock's \"Bang! You're Dead\" and then performed a new/old recognition memory test on 40 movie frames with confidence ratings. Electrodes targeted the amygdala, hippocampus and medial frontal cortex. This is an iEEG-BIDS conversion of the macroelectrode field potentials originally released in NWB format on DANDI (000623).",
-  "methods_description": "Macro channels were acquired with a Neuralynx ATLAS system at 2000 Hz with a 0.1 Hz hardware high-pass, low-pass filtered at 500 Hz and decimated to 1000 Hz. The NWB LFP_macro series were written unchanged to BrainVision float32 microvolts, with no filtering, resampling or re-referencing. Trials, TTL markers and movie-frame times were mapped to BIDS events with a 10 s pre-roll correction.",
+  "description": "Intracranial EEG recorded from clinical macroelectrode contacts of hybrid Behnke-Fried depth electrodes in 16 patients with drug-resistant epilepsy during invasive monitoring. Participants passively watched an 8-minute edited Hitchcock episode and then performed a new/old recognition memory test on movie frames with confidence ratings. Electrodes targeted the amygdala, hippocampus and medial frontal cortex. This is an iEEG-BIDS representation of the macroelectrode data from DANDI 000623, with signal values unchanged.",
+  "methods_description": "Macro channels were acquired with a Neuralynx ATLAS system at 2000 Hz with a 0.1 Hz hardware high-pass, low-pass filtered at 500 Hz and decimated to 1000 Hz. Recordings were cropped to 10 s before movie onset through 10 s after task end. Participants watched an 8-min movie excerpt (encoding) and then performed a recognition test on 40 frames (20 seen, 20 unseen) with a 1-6 confidence rating. NWB LFP_macro series were written to BrainVision float32 microvolts without filtering, resampling, re-referencing or channel removal.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -35,7 +35,7 @@
       "term": "intracranial EEG"
     },
     {
-      "term": "stereoelectroencephalography"
+      "term": "stereo-EEG"
     },
     {
       "term": "movie watching"
@@ -52,9 +52,14 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
     },
     {
-      "term": "Memory",
+      "term": "Amygdala",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D008568"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000679"
+    },
+    {
+      "term": "Hippocampus",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D006624"
     }
   ],
   "related_identifiers": [
@@ -109,6 +114,7 @@
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
     ".md",
     ".nwb",
@@ -118,5 +124,5 @@
     ".yaml",
     ".yml"
   ],
-  "source_hash": "ffa2083ce4eefbff9804f7de0af3b91779bfd20210add82a5969da666437464b"
+  "source_hash": "3c6f2d1e5856d844827a21a5786a1c416697fe6c2482d0a7bb638701f78137cb"
 }
