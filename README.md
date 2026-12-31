@@ -116,9 +116,9 @@ Coordinates
 -----------
 electrodes.tsv x/y/z are copied from the NWB electrodes table, which the authors' writer fills from
 per-patient MNI coordinate files (macro_MNI.xyz). The paper states that locations are provided in
-MNI152 coordinates and shows them on the MNI152NLin2009cAsym template (the authors' figure code plots
-these x/y/z on that template); coordsystem.json therefore uses iEEGCoordinateSystem
-"MNI152NLin2009cAsym" with a description quoting the paper, units mm. The NWB column descriptions ("+x is posterior" etc.) are PyNWB defaults
+MNI152 coordinates and shows them on the MNI152NLin2009cAsym template; because the template variant
+used to compute the values is not stated, coordsystem.json uses iEEGCoordinateSystem "Other" with
+this description, units mm. The NWB column descriptions ("+x is posterior" etc.) are PyNWB defaults
 and do not describe these values. The authors note that some template-space locations fall in white
 matter due to misregistration. Native-space coordinates and images are not released.
 
@@ -186,3 +186,12 @@ the DANDI files, with generic channel tables (type n/a, sampling frequency -1) n
 series, no DOI and no version of record. It is a metadata mirror of the same NWB release, not an
 archived iEEG-BIDS copy; it is acknowledged here as related prior work. As of 2026-10-06 no iEEG-BIDS
 version of these recordings was found on DANDI, OpenNeuro (ds004798 is the fMRI part only) or NEMAR.
+
+Coordinate system (version 1.0.1)
+---------------------------------
+This section corrects the text above; the text above is kept as published.
+
+coordsystem.json now uses iEEGCoordinateSystem "MNI152NLin2009cAsym" with a description quoting the paper, units mm.
+This template variant is inferred: Keles et al. (2024) provide the locations in "MNI152 coordinates" and show them on the
+MNI152NLin2009cAsym template, and the authors' figure code plots these x/y/z on that template. The paper does not say that
+the values were computed in this variant.
