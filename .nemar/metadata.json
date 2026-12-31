@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Movie watching and recognition memory: depth-electrode macro iEEG from Keles et al. 2024 (DANDI 000623)",
-  "description": "Intracranial EEG recorded from clinical macroelectrode contacts of hybrid Behnke-Fried depth electrodes in 16 patients with drug-resistant epilepsy during invasive monitoring. Participants passively watched an 8-minute edited Hitchcock episode and then performed a new/old recognition memory test on movie frames with confidence ratings. Electrodes targeted the amygdala, hippocampus and medial frontal cortex. This is an iEEG-BIDS representation of the macroelectrode data from DANDI 000623, with signal values unchanged.",
-  "methods_description": "Macro channels were acquired with a Neuralynx ATLAS system at 2000 Hz with a 0.1 Hz hardware high-pass, low-pass filtered at 500 Hz and decimated to 1000 Hz. Recordings were cropped to 10 s before movie onset through 10 s after task end. Participants watched an 8-min movie excerpt (encoding) and then performed a recognition test on 40 frames (20 seen, 20 unseen) with a 1-6 confidence rating. NWB LFP_macro series were written to BrainVision float32 microvolts without filtering, resampling, re-referencing or channel removal.",
+  "description": "Intracranial EEG recorded from clinical macroelectrode contacts of hybrid Behnke-Fried depth electrodes in 16 patients with drug-resistant epilepsy undergoing invasive monitoring. Participants passively watched an 8-minute edited Hitchcock excerpt and then completed a new/old recognition memory test on movie frames with confidence ratings. Electrodes targeted amygdala, hippocampus and medial frontal cortex. This is an iEEG-BIDS conversion of the macroelectrode field potentials from DANDI 000623, with signal values preserved.",
+  "methods_description": "Macro channels were acquired with a Neuralynx ATLAS system at 2000 Hz, low-pass filtered at 500 Hz and decimated to 1000 Hz. Each run comprised movie watching (encoding) followed by a recognition test of 40 frames (20 seen, 20 unseen) with a 1-6 confidence rating. Recordings were made in the epilepsy monitoring unit. Data were converted from NWB to BrainVision float32 microvolts without filtering, resampling, re-referencing or channel removal.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -38,13 +38,13 @@
       "term": "stereo-EEG"
     },
     {
+      "term": "depth electrodes"
+    },
+    {
       "term": "movie watching"
     },
     {
       "term": "recognition memory"
-    },
-    {
-      "term": "depth electrodes"
     },
     {
       "term": "Epilepsy",
@@ -121,8 +121,7 @@
     ".tsv",
     ".vhdr",
     ".vmrk",
-    ".yaml",
-    ".yml"
+    ".yaml"
   ],
-  "source_hash": "3c6f2d1e5856d844827a21a5786a1c416697fe6c2482d0a7bb638701f78137cb"
+  "source_hash": "2c1eb5bc7f7ad7fdf476fff5fd3df267107e674e959d5cbb9b523548f1d18a6d"
 }
