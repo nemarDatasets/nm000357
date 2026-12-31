@@ -23,6 +23,7 @@
   "value": {
     "Description": "TTL code. Source description: The events correspond to the TTL markers for each session. The TTL markers are the following: 4 = start of the movie, 40-49 = frame number mapping to a log file, 33 = keypress, 7 = start probe for recognition, 9 = startITI, 1 = start fixation, 10 = end fixation, 52 = screen of instruction, 66 = end of experiment Codes 0 and 32 also occur in a few source files but are not described by the source.",
     "Levels": {
+      "0": "not described by the source",
       "1": "start fixation",
       "4": "start of the movie",
       "7": "start probe for recognition",

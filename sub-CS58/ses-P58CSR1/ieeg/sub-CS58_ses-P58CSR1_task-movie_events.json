@@ -28,6 +28,7 @@
       "7": "start probe for recognition",
       "9": "startITI",
       "10": "end fixation",
+      "32": "not described by the source",
       "33": "keypress",
       "40": "frame number mapping to a log file (40-49)",
       "41": "frame number mapping to a log file (40-49)",

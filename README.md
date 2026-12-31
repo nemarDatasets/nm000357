@@ -186,3 +186,12 @@ the DANDI files, with generic channel tables (type n/a, sampling frequency -1) n
 series, no DOI and no version of record. It is a metadata mirror of the same NWB release, not an
 archived iEEG-BIDS copy; it is acknowledged here as related prior work. As of 2026-10-06 no iEEG-BIDS
 version of these recordings was found on DANDI, OpenNeuro (ds004798 is the fMRI part only) or NEMAR.
+
+Coordinate system (version 1.0.1)
+---------------------------------
+This section corrects the text above; the text above is kept as published.
+
+coordsystem.json now uses iEEGCoordinateSystem "MNI152NLin2009cAsym" with a description quoting the paper, units mm.
+This template variant is inferred: Keles et al. (2024) provide the locations in "MNI152 coordinates" and show them on the
+MNI152NLin2009cAsym template, and the authors' figure code plots these x/y/z on that template. The paper does not say that
+the values were computed in this variant.

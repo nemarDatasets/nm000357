@@ -1,2 +1,7 @@
+1.0.1 2026-12-30
+  - 29 coordsystem.json: iEEGCoordinateSystem "Other" -> "MNI152NLin2009cAsym", inferred from the figure and the figure code of Keles et al. 2024; the description says so. Coordinates and units unchanged.
+  - 3 events.json: the codes 0 and 32 listed among the levels of value, as "not described by the source", because they occur in the event tables of these recordings. Event tables unchanged.
+  - README.md: new section "Coordinate system (version 1.0.1)" at the end. No recording, channel or event file changed.
+
 1.0.0 2026-10-06
   - Initial iEEG-BIDS representation of the macroelectrode recordings of DANDI 000623 version 0.240227.2023.
